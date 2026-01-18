@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.npm-cache/
+.node/
+
+# Electron/Vite
+/dist/
+release/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
